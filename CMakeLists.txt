@@ -11,9 +11,9 @@ find_package(Qt6 6.5 REQUIRED COMPONENTS Widgets Network)
 
 qt_add_executable(MYRAA_Audio_Downloader
     WIN32
-    src/main.cpp
-    src/MainWindow.h
-    src/MainWindow.cpp
+    main.cpp
+    MainWindow.h
+    MainWindow.cpp
 )
 
 target_link_libraries(MYRAA_Audio_Downloader PRIVATE
